@@ -1,33 +1,93 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre</title>
-    <link rel="stylesheet" href="../static/sobre.css">
+    <title>Sobre - Patinha Dourada</title>
+    <link rel="icon" href="{{ url_for('static', filename='imagens/favicon.png') }}" type="image/png">
+    <link rel="stylesheet" href="{{ url_for('static', filename='parceiros.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
 </head>
-<body>
-    <header>
+
+<body class="body-sobre">
+    <!-- CABEÇALHO DA PÁGINA -->
+    <header class="topo" id="topo">
+        <a href="/" class="logo-topo">
+            <span>Patinha <b>Dourada</b></span>
+        </a>
+
         <nav>
-            <!--BARRA DE  NAVEGAÇAO-->
-            <a href="/">home</a>
-            <a href="/parceiros">parceiros</a>
-            <a href="/servicos">serviços</a>
-            <a href="/sobre">sobre</a>
+            <a href="/">Home</a>
+            <a href="/parceiros">Parceiros</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
         </nav>
     </header>
 
-        <!--CONTEUDO DA PAGINA-->
-    <div class="sobre">
-        
-        <p>Cuidamos do seu melhor amigo como se fosse nosso. Oferecemos uma seleção completa de rações, petiscos, brinquedos e serviços de banho e tosa com foco total no bem-estar, na segurança e no carinho que o seu pet merece. Visite nossa loja física ou peça pelo delivery!</p>
-        
-    </div>
-    <!--RODAPÉ DA PAGINA-->
-    <footer>
-        <p>Somos uma empresa que busca cuidar do seu pet.</p>
-        <p>conheça nossos produtos e serviços.</p>
-        <p>&copy;{{ anoAtual }} - Todos os direitos reservados</p>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="sobre">
+        <section class="sobre-caixa">
+            <h1>Sobre a Patinha Dourada</h1>
+            <p class="sobre-texto">
+                Cuidamos do seu melhor amigo como se fosse nosso. Oferecemos uma seleção completa de produtos e cuidados com foco total no bem-estar, na segurança e no carinho que o seu pet merece.
+            </p>
+
+            <div class="sobre-destaques">
+                <div class="destaque-item">
+                    <h3>Produtos Selecionados</h3>
+                    <p>Rações, petiscos e brinquedos das melhores marcas.</p>
+                </div>
+                <div class="destaque-item">
+                    <h3>Banho e Tosa</h3>
+                    <p>Equipe dedicada para cuidar com paciência e segurança.</p>
+                </div>
+                <div class="destaque-item">
+                    <h3>Loja e Delivery</h3>
+                    <p>Visite nossa loja física ou receba tudo no conforto de casa.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Patinha <b>Dourada</b></span>
+                </a>
+                <p>Cuidando do seu pet com carinho, do banho ao brinquedo favorito.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/parceiros">Parceiros</a></li>
+                    <li><a href="/servicos">Serviços</a></li>
+                    <li><a href="/sobre">Sobre</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua das Patinhas, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@patinhadourada.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="rodape-base">
+            <div>
+                <span>&copy; {{ anoAtual }} Patinha Dourada - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>

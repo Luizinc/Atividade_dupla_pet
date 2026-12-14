@@ -1,0 +1,103 @@
+/* Estrutura geral para preencher 100% da altura da tela sem vão abaixo do rodapé */
+html, body.body-sobre {
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+body.body-sobre {
+    display: flex !important;
+    flex-direction: column !important;
+    background-color: #FAF8F5;
+    background-image: url("/static/imagens/Padrão Pet Dourado Minimalista sobre.png");
+    background-size: 360px;
+    background-repeat: repeat;
+    background-position: center;
+}
+
+/* Conteúdo principal centralizado */
+main.sobre {
+    flex: 1 0 auto !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* Cartão principal */
+.sobre-caixa {
+    background-color: #181818;
+    color: #FFFFFF;
+    max-width: 920px;
+    width: 100%;
+    padding: 45px 40px;
+    border-radius: 16px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.sobre-caixa h1 {
+    color: #D4AF37;
+    font-size: 2rem;
+    margin-bottom: 18px;
+    max-width: none;
+}
+
+.sobre-texto {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: #E0E0E0;
+    max-width: 700px;
+    margin: 0 auto 36px auto;
+}
+
+/* Grade dos 3 cartões de destaque */
+.sobre-destaques {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.destaque-item {
+    background-color: #262626;
+    padding: 24px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-top: 3px solid #D4AF37;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.destaque-item:hover {
+    transform: translateY(-3px);
+    border-color: #D4AF37;
+}
+
+.destaque-item h3 {
+    color: #D4AF37;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.destaque-item p {
+    color: #CCCCCC;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Ajustes do rodapé */
+footer.rodape {
+    margin-top: auto !important;
+    margin-bottom: 0 !important;
+}
+
+.rodape .redes {
+    margin-top: 14px;
+    display: flex;
+    gap: 14px;
+}
+
+.rodape .redes a {
+    color: #D4AF37;
+    font-weight: 600;
+}

@@ -19,5 +19,9 @@ def sobre ():
 @app.route('/parceiros')
 def parceiros ():
     return render_template('parceiros.html')
+
+@app.route('/servicos.html')
+def servicos():
+    return render_template('servicos.html')
 if __name__ == '__main__':
     app.run(debug=True)
