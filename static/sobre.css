@@ -1,0 +1,56 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    background-image: url('imagens/Padrão\ Pet\ Dourado\ Minimalista\ sobre.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Conteúdo principal */
+main {
+    flex: 1;
+}
+
+/* Rodapé */
+footer {
+    width: 100%;
+    margin-top: auto;
+    background-color: #1F1F1F;
+    color: #FFFFFF;
+    border-top: 3px solid #D4AF37;
+    padding: 30px 0;
+    text-align: center;
+}
+
+footer h3 {
+    color: #D4AF37;
+}
+
+footer a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #D4AF37;
+}
+
+h1{
+    text-align: center;
+    max-width: 20px;
+}
+
