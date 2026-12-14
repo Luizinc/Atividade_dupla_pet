@@ -1,22 +1,22 @@
 /* Estrutura geral para preencher 100% da altura da tela sem vão abaixo do rodapé */
-html, body.body-sobre {
+html, body.body-servicos {
     min-height: 100vh !important;
     margin: 0 !important;
     padding: 0 !important;
 }
 
-body.body-sobre {
+body.body-servicos {
     display: flex !important;
     flex-direction: column !important;
     background-color: #FAF8F5;
-    background-image: url("/static/imagens/Padrão Pet Dourado Minimalista sobre.png");
+    background-image: url("/static/imagens/foto_home.jpg");
     background-size: 360px;
     background-repeat: repeat;
     background-position: center;
 }
 
 /* Conteúdo principal centralizado */
-main.sobre {
+main.servicos {
     flex: 1 0 auto !important;
     display: flex;
     justify-content: center;
@@ -25,7 +25,7 @@ main.sobre {
 }
 
 /* Cartão principal */
-.sobre-caixa {
+.servicos-caixa {
     background-color: #181818;
     color: #FFFFFF;
     max-width: 920px;
@@ -37,49 +37,49 @@ main.sobre {
     text-align: center;
 }
 
-.sobre-caixa h1 {
+.servicos-caixa h1 {
     color: #D4AF37;
     font-size: 2rem;
     margin-bottom: 18px;
     max-width: none;
 }
 
-.sobre-texto {
+.servicos-texto {
     font-size: 1.08rem;
     line-height: 1.7;
     color: #E0E0E0;
-    max-width: 700px;
+    max-width: 720px;
     margin: 0 auto 36px auto;
 }
 
-/* Grade dos 3 cartões de destaque */
-.sobre-destaques {
+/* Grade 2x2 para os 4 cartões de serviços */
+.servicos-grade {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
 }
 
-.destaque-item {
+.servico-item {
     background-color: #262626;
-    padding: 24px 20px;
+    padding: 24px 22px;
     border-radius: 12px;
     border: 1px solid rgba(212, 175, 55, 0.25);
     border-top: 3px solid #D4AF37;
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.destaque-item:hover {
+.servico-item:hover {
     transform: translateY(-3px);
     border-color: #D4AF37;
 }
 
-.destaque-item h3 {
+.servico-item h3 {
     color: #D4AF37;
     margin-bottom: 10px;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
 }
 
-.destaque-item p {
+.servico-item p {
     color: #CCCCCC;
     font-size: 0.95rem;
     line-height: 1.5;

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre - Patinha Dourada</title>
+    <title>Serviços - Patinha Dourada</title>
     <link rel="icon" href="{{ url_for('static', filename='imagens/favicon.png') }}" type="image/png">
     <link rel="stylesheet" href="{{ url_for('static', filename='parceiros.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='servicos.css') }}">
 </head>
 
-<body class="body-sobre">
+<body class="body-servicos">
     <!-- CABEÇALHO DA PÁGINA -->
     <header class="topo" id="topo">
         <a href="/" class="logo-topo">
@@ -25,25 +25,32 @@
     </header>
 
     <!-- CONTEÚDO PRINCIPAL -->
-    <main class="sobre">
-        <section class="sobre-caixa">
-            <h1>Sobre a Patinha Dourada</h1>
-            <p class="sobre-texto">
-                Cuidamos do seu melhor amigo como se fosse nosso. Oferecemos uma seleção completa de produtos e cuidados com foco total no bem-estar, na segurança e no carinho que o seu pet merece.
+    <main class="servicos">
+        <section class="servicos-caixa">
+            <h1>Cuidado Completo para seu Pet</h1>
+            <p class="servicos-texto">
+                Cuidado completo para o seu melhor amigo em um só lugar: banho e tosa, corte de unhas, atendimento veterinário e hotel pet com total segurança e carinho.
             </p>
 
-            <div class="sobre-destaques">
-                <div class="destaque-item">
-                    <h3>Produtos Selecionados</h3>
-                    <p>Rações, petiscos e brinquedos das melhores marcas.</p>
-                </div>
-                <div class="destaque-item">
+            <div class="servicos-grade">
+                <div class="servico-item">
                     <h3>Banho e Tosa</h3>
-                    <p>Equipe dedicada para cuidar com paciência e segurança.</p>
+                    <p>Higiene completa com produtos suaves, paciência e todo o carinho que seu pet merece.</p>
                 </div>
-                <div class="destaque-item">
-                    <h3>Loja e Delivery</h3>
-                    <p>Visite nossa loja física ou receba tudo no conforto de casa.</p>
+
+                <div class="servico-item">
+                    <h3>Corte de Unhas</h3>
+                    <p>Corte seguro, rápido e delicado para garantir o conforto e a saúde das patinhas do seu amigo.</p>
+                </div>
+
+                <div class="servico-item">
+                    <h3>Veterinário</h3>
+                    <p>Consultas, vacinas e exames preventivos com profissionais atenciosos para garantir a saúde do seu pet.</p>
+                </div>
+
+                <div class="servico-item">
+                    <h3>Hotel Pet</h3>
+                    <p>Hospedagem acolhedora, segura e divertida para o seu pet se sentir em casa enquanto você viaja.</p>
                 </div>
             </div>
         </section>

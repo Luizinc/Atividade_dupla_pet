@@ -9,7 +9,7 @@ body.body-sobre {
     display: flex !important;
     flex-direction: column !important;
     background-color: #FAF8F5;
-    background-image: url("/static/imagens/Padrão Pet Dourado Minimalista sobre.png");
+    background-image: url("../static/imagens/foto_home.jpg");
     background-size: 360px;
     background-repeat: repeat;
     background-position: center;
