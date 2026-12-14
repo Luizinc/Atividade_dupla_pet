@@ -4,16 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Patinha de Ouro</title>
-    <link rel="shortcut icon" href="../static/imagens/logo_patinha.jpg" type="image/x-icon">
+    <link rel="icon" href="{{ url_for('static', filename='imagens/logo_patinha.jpg') }}" type="image/jpeg">
     <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
-
 </head>
 <body class="body-index">
-    <!-- CABEÇALHO DA PÁGINA (com id="topo" para o botão do rodapé funcionar) -->
+    <!-- CABEÇALHO DA PÁGINA -->
     <header class="topo" id="topo">
         <a href="/" class="logo-topo">
-            <!-- Se quiser colocar a imagem da logo que geramos, descomente a linha abaixo: -->
-            <!-- <img src="{{ url_for('static', filename='imagens/logo.png') }}" alt="Logo"> -->
+            <img src="{{ url_for('static', filename='imagens/logo_patinha.jpg') }}" alt="Logo Patinha Dourada" class="img-logo">
             <span>Patinha <b>Dourada</b></span>
         </a>
 
@@ -30,7 +28,10 @@
         <div class="hero-caixa">
             <h1>Bem-vindo à Patinha Dourada!</h1>
             <p>Somos uma empresa que busca cuidar do seu pet.</p>
-            <p>Conheça nossos pareciros e serviços.</p>
+            <p>Conheça nossos parceiros e serviços.</p>
+
+            <!-- Logo abaixo do texto de boas-vindas -->
+            <img src="{{ url_for('static', filename='imagens/logo_patinha.jpg') }}" alt="Logo Patinha Dourada" class="logo-central">
         </div>
     </main>
 
@@ -68,7 +69,7 @@
         </div>
         <div class="rodape-base">
             <div>
-                <span>&copy; {{ anoAtual }} Patinha Dourada - Todos os direitos reservados</span>
+                <span>&copy; 2026 Patinha Dourada - Todos os direitos reservados</span>
                 <a href="#topo">Voltar ao topo</a>
             </div>
         </div>
