@@ -1,20 +1,81 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parceiros do pet shop</title>
-    <link rel="stylesheet" href="../static/parceiros.css">
+    <title>Parceiros - Patinha de Ouro</title>
+    <link rel="icon" href="{{ url_for('static', filename='imagens/favicon.png') }}" type="image/png">
+    <link rel="stylesheet" href="{{ url_for('static', filename='parceiros.css') }}">
 </head>
-<body>
-    <header>
+
+<body class="body-parceiros">
+    <!-- CABEÇALHO DA PÁGINA -->
+    <header class="topo" id="topo">
+        <a href="/" class="logo-topo">
+            <span>Patinha <b>Dourada</b></span>
+        </a>
+
         <nav>
-            <!--BARRA DE  NAVEGAÇAO-->
-            <a href="/">home</a>
-            <a href="/parceiros">parceiros</a>
-            <a href="/servicos">serviços</a>
-            <a href="/sobre">sobre</a>
+            <a href="/">Home</a>
+            <a href="/parceiros">Parceiros</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
         </nav>
-    </header>>
+    </header>
+
+    <!-- CONTEÚDO DA PÁGINA -->
+    <main class="hero">
+        <div class="hero-caixa">
+            <h1>Conheça nossos parceiros</h1>
+            <p>Somos uma empresa que oferecemos diversas possibilidades aos nossos clientes.</p>
+            <p>Conheça nossos serviços.</p>
+        </div>
+
+        <!-- Imagem única dos parceiros posicionada abaixo da caixa de texto -->
+        <div class="caixa-imagem-parceiros">
+            <img src="{{ url_for('static', filename='imagens/foto-parceiros.jpg') }}" alt="Nossos Parceiros">
+        </div>
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Patinha <b>Dourada</b></span>
+                </a>
+                <p>Cuidando do seu pet com carinho, do banho ao brinquedo favorito.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/parceiros">Parceiros</a></li>
+                    <li><a href="/servicos">Serviços</a></li>
+                    <li><a href="/sobre">Sobre</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua das Patinhas, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@patinhadourada.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="rodape-base">
+            <div>
+                <span>&copy; 2026 Patinha Dourada - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
