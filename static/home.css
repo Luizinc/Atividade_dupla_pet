@@ -102,3 +102,26 @@ a {
     margin: auto;
     justify-content: space-between;
 }
+
+.logo-topo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.4rem;
+    color: #222;
+    text-decoration: none;
+}
+
+.img-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%; /* Deixa a logo redondinha e esconde o fundo quadrado */
+}
+
+.logo-central {
+    width: 140px;
+    height: auto;
+    margin-top: 25px;
+    border-radius: 12px;
+}
